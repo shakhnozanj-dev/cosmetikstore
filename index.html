@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Market</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">BEAUTY MARKET 💗</div>
+
+        <input type="text" id="search" placeholder="Kosmetika qidirish...">
+
+        <button class="cart" onclick="openCart()">
+            🛒 Savatcha (<span id="son">0</span>)
+        </button>
+    </header>
+
+    <div class="menu">
+        <button onclick="filter('Hammasi')">Hammasi</button>
+        <button onclick="filter('BIOAQUA')">BIOAQUA</button>
+        <button onclick="filter('Toner')">Toner</button>
+        <button onclick="filter('Krem')">Kremlar</button>
+        <button onclick="filter('Maska')">Maskalar</button>
+        <button onclick="filter('Serum')">Serumlar</button>
+        <button onclick="filter('Nabor')">Naborlar</button>
+    </div>
+
+    <section class="banner">
+        <div>
+            <h1>Go‘zallik o‘zingizdan boshlanadi!</h1>
+            <p>Eng yaxshi kosmetika mahsulotlari bir joyda</p>
+            <button onclick="filter('Hammasi')">
+                Xarid qilish
+            </button>
+        </div>
+    </section>
+
+    <h2 class="title">Mashhur mahsulotlar</h2>
+
+    <div class="products" id="products"></div>
+
+    <div class="cart-box" id="cartBox">
+
+        <div class="cart-head">
+            <h2>Savatchangiz 🛒</h2>
+            <button onclick="closeCart()">✖</button>
+        </div>
+
+        <div id="cartList"></div>
+
+        <h3>Jami: <span id="total">0</span> so'm</h3>
+
+        <button class="buy" onclick="buy()">
+            Buyurtma berish
+        </button>
+
+    </div>
+
+    <div class="cover" id="cover" onclick="closeCart()"></div>
+
+    <footer>
+        <h2>BEAUTY MARKET</h2>
+        <p>Sizning go‘zalligingiz biz uchun muhim 💗</p>
+        <p>© 2026 Beauty Market</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
